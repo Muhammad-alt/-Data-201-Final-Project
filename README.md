@@ -1,4 +1,7 @@
 # -Data-201-Final-Project
+
+## Spam or Non-Spam: Protecting Your Emails
+
 This is the repository on the final project for Data 201.  
 
 Data Source link: https://archive.ics.uci.edu/dataset/94/spambase
